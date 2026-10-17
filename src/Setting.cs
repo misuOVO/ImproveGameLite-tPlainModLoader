@@ -7,7 +7,7 @@ using tContentPatch.Content.UI.ModSet;
 using Terraria;
 using Terraria.UI;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 功能开关与参数, 保存在模组文件夹 setting.json
@@ -240,7 +240,7 @@ namespace ImproveGamePro
         }
 
         public override string Name => "功能开关";
-        public override string Title => "更好的体验Pro: 功能开关";
+        public override string Title => "更好的体验Lite: 功能开关";
         public override string FilePath => "setting.json";
         public override Type DataType => typeof(Data);
 

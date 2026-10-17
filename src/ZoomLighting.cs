@@ -7,7 +7,7 @@ using Terraria;
 using Terraria.Graphics;
 using Terraria.Graphics.Light;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 视野放大后的光照覆盖修复 (彩色/白色光照, 即 LegacyLighting 路径):

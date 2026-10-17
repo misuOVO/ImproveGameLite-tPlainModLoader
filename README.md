@@ -1,4 +1,4 @@
-# 更好的体验Pro (ImproveGamePro)
+# 更好的体验Lite (ImproveGameLite)
 
 基于 **[tPlainModLoader](https://github.com/github-user-64/tPlainModLoader)** (1.4.5 分支) 对 **[ImproveGame 更好的体验](https://github.com/487666123/ImproveGame)** (tModLoader 1.4.4, 75k 行) 的**第一批 QoL 功能复刻**。
 
@@ -183,17 +183,17 @@ tPlainModLoader 只提供 Harmony 补丁 + UI + 设置框架, 因此 ImproveGame
 dotnet build -c Release
 ```
 
-产物**直接输出到实际 Mod 目录** `~/下载/Mods/ImproveGamePro/`(与 SundryTool/WandsTool 等现成 mod 并列, 结构/格式一致: 单行 JSON + BOM, key 采用 `StaticTile.` 前缀惯例):
+产物**直接输出到实际 Mod 目录** `~/下载/Mods/ImproveGameLite/`(与 SundryTool/WandsTool 等现成 mod 并列, 结构/格式一致: 单行 JSON + BOM, key 采用 `StaticTile.` 前缀惯例):
 
 ```
-/home/misu/下载/Mods/ImproveGamePro/
-├── ImproveGamePro.dll   (PE32 x86)
+/home/misu/下载/Mods/ImproveGameLite/
+├── ImproveGameLite.dll   (PE32 x86)
 ├── info.json
 ├── loadConfig.json
 └── ico.png               (80x80 封面, tools/make_ico.py 生成)
 ```
 
-整个文件夹即为可安装的模组; 拷入 tPlainModLoader 的 `Mods/` 目录 (或直接把该目录作为其 Mods) 启用即可。如需改输出位置, 修改 `ImproveGamePro.csproj` 中的 `OutputPath`。
+整个文件夹即为可安装的模组; 拷入 tPlainModLoader 的 `Mods/` 目录 (或直接把该目录作为其 Mods) 启用即可。如需改输出位置, 修改 `ImproveGameLite.csproj` 中的 `OutputPath`。
 
 ## 编译环境说明 (dll/ 目录如何来)
 
@@ -265,7 +265,7 @@ dotnet build -c Release
 | `0Harmony.dll` | HarmonyX (随加载器分发) |
 | `Newtonsoft.Json.dll` | 游戏目录 |
 
-构建输出到 csproj 的 `OutputPath` (默认 `下载/Mods/ImproveGamePro/`, 可自行改为任意 mod 目录), 并自动把 `Resource/info.json`、`Resource/loadConfig.json`、`Resource/ico.png` 拷贝到输出根目录 — 即成品 mod 文件夹。
+构建输出到 csproj 的 `OutputPath` (默认 `下载/Mods/ImproveGameLite/`, 可自行改为任意 mod 目录), 并自动把 `Resource/info.json`、`Resource/loadConfig.json`、`Resource/ico.png` 拷贝到输出根目录 — 即成品 mod 文件夹。
 
 ## 许可
 

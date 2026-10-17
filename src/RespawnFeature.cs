@@ -2,7 +2,7 @@ using HarmonyLib;
 using Terraria;
 using Terraria.DataStructures;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 重生相关三开关 (参考 ImproveGame BedEverywhere / QuickRespawn / RespawnWithFullHP)

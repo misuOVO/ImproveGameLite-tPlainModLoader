@@ -8,7 +8,7 @@ using Terraria.GameContent;
 using Terraria.GameInput;
 using Terraria.UI;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 按键绑定行: 左侧标签, 右侧当前键名; 点击进入监听, 按下任意键绑定 (Esc 取消)。

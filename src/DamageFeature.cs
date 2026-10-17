@@ -2,7 +2,7 @@ using System;
 using HarmonyLib;
 using Terraria;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 伤害无波动: 原版 Main.DamageVar 在伤害>1 时施加约±15% 随机波动 (受幸运影响),

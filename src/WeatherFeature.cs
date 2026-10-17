@@ -3,7 +3,7 @@ using tContentPatch;
 using Terraria;
 using Terraria.GameContent.Events;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 天气/事件锁定 (参考 ImproveGame WeatherController, 简化为持久配置):

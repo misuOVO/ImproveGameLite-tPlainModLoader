@@ -3,7 +3,7 @@ using Terraria;
 using Terraria.GameContent;
 using Terraria.UI;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 大背包参与制作 (1.4.5 新配方系统 Recipe + CraftingRequests):

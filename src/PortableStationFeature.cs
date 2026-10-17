@@ -1,7 +1,7 @@
 using HarmonyLib;
 using Terraria;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 便携制作站: 把背包内所有可放置方块物品当作对应制作站

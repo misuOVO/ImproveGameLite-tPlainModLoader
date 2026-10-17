@@ -4,7 +4,7 @@ using Terraria;
 using Terraria.GameContent.Items;
 using Terraria.ID;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 物品调整集合 (SetDefaults 后处理):

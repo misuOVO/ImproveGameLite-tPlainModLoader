@@ -10,7 +10,7 @@ using Terraria.GameContent;
 using Terraria.GameContent.UI.Elements;
 using Terraria.UI;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 游戏时钟: 右上角小面板显示当前游戏时刻 (24 小时制), 四个预设按钮一键改时间;
@@ -594,7 +594,7 @@ namespace ImproveGamePro
             if (index == -1) return;
 
             gameInterfaceLayers.Insert(index, new LegacyGameInterfaceLayer(
-                "ImproveGamePro: Clock",
+                "ImproveGameLite: Clock",
                 () =>
                 {
                     // 保险丝: 绘制异常不能中断后续层 (否则 vanilla 光标层不执行, 指针消失)

@@ -2,7 +2,7 @@ using Microsoft.Xna.Framework;
 using tContentPatch;
 using Terraria;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 渔夫任务无冷却: 交完任务立即复位完成标记

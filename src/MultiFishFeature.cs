@@ -4,7 +4,7 @@ using tContentPatch;
 using Terraria;
 using Terraria.ID;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 多重钓鱼 (挂 PatchPlayer.UpdatePrefix + ItemCheck_PullFishingBobbers postfix):

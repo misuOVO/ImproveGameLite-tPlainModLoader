@@ -6,7 +6,7 @@ using Terraria.Audio;
 using Terraria.GameContent;
 using Terraria.UI;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 紧凑参数滑条: 参考原版 UIColoredSlider.DrawValueBar 自绘, 所有内容严格限制在元素矩形内。

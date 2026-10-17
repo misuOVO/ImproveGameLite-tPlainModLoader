@@ -3,7 +3,7 @@ using HarmonyLib;
 using Microsoft.Xna.Framework;
 using Terraria;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 连锁挖矿: 挖掉一个方块后, 把连通的同类方块一并挖掉 (BFS, 单帧上限 100)

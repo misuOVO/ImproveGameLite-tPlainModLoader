@@ -3,7 +3,7 @@ using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.GameInput;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 视野缩放限制突破: 原版把 Main.GameZoomTarget 钳制在 1~2 倍 (按键调整处 + 应用矩阵处双重 clamp)。

@@ -3,7 +3,7 @@ using HarmonyLib;
 using Terraria;
 using Terraria.ID;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 召唤物/鱼饵不消耗 (参考 ImproveGame NoConsume_SummonItem):

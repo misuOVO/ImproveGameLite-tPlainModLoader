@@ -4,7 +4,7 @@ using tContentPatch.ModLoad;
 using tContentPatch.Patch;
 using Terraria;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 钓鱼池无大小惩罚: 原版按水域方块数给予渔力惩罚, 补丁直接把数量视为足够大
@@ -13,7 +13,7 @@ namespace ImproveGamePro
     /// </summary>
     internal class PondMod : Mod
     {
-        private const string patchId = "ImproveGamePro.pondPatch";
+        private const string patchId = "ImproveGameLite.pondPatch";
         private Harmony harmony = null;
         private static string modDir = null;
         private static readonly System.Collections.Generic.HashSet<string> loggedErrors = new System.Collections.Generic.HashSet<string>();

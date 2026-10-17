@@ -4,10 +4,10 @@
     <OutputType>Library</OutputType>
     <PlatformTarget>x86</PlatformTarget>
     <LangVersion>7.3</LangVersion>
-    <AssemblyName>ImproveGamePro</AssemblyName>
-    <RootNamespace>ImproveGamePro</RootNamespace>
+    <AssemblyName>ImproveGameLite</AssemblyName>
+    <RootNamespace>ImproveGameLite</RootNamespace>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
-    <OutputPath>/home/misu/下载/Mods/ImproveGamePro/</OutputPath>
+    <OutputPath>/home/misu/下载/Mods/ImproveGameLite/</OutputPath>
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
     <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
     <DebugType>none</DebugType>

@@ -3,7 +3,7 @@ using HarmonyLib;
 using Terraria;
 using Terraria.Enums;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 农业/世界补丁 (参考 ImproveGame: NoBiomeSpread / NPCLiveInEvil / 草药两件套 / BannerRequirement)

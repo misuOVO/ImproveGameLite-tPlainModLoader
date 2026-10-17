@@ -1,7 +1,7 @@
 using HarmonyLib;
 using Terraria.GameContent;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 晶塔四开关 (参考 ImproveGame PylonModify + NoPylonRestrictions, 对应其 4 个配置项):

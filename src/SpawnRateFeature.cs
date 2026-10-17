@@ -1,7 +1,7 @@
 using HarmonyLib;
 using Terraria;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 刷怪倍率: 1.4.5 的自然刷怪链 = Main.DoUpdateInWorld_Inner → NPC.SpawnNPC →

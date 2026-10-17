@@ -1,7 +1,7 @@
 using tContentPatch;
 using Terraria;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>
     /// 无限增益: 增益剩余时长不足时自动续期, 负面效果可排除

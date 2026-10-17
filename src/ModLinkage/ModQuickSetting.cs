@@ -7,7 +7,7 @@ using tContentPatch.ModLoad;
 using Terraria;
 using Terraria.UI;
 
-namespace ImproveGamePro.ModLinkage
+namespace ImproveGameLite.ModLinkage
 {
     /// <summary>
     /// QuickSetting 联动 (官方 Mods/QuickSetting):

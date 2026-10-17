@@ -12,7 +12,7 @@ using Terraria.GameInput;
 using Terraria.ID;
 using Terraria.UI;
 
-namespace ImproveGamePro
+namespace ImproveGameLite
 {
     /// <summary>大背包存档条目 (精简三元组, 避免序列化整个 Item)</summary>
     public class BagItem
@@ -857,7 +857,7 @@ namespace ImproveGamePro
             if (index == -1) return;
 
             gameInterfaceLayers.Insert(index, new LegacyGameInterfaceLayer(
-                "ImproveGamePro: BigBag",
+                "ImproveGameLite: BigBag",
                 () =>
                 {
                     // 保险丝: 大背包绘制异常时中断不了后续层 (否则 vanilla "Vanilla: Cursor" 光标层不执行, 指针消失)
