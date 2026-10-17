@@ -2,7 +2,7 @@
 
 基于 **[tPlainModLoader](https://github.com/github-user-64/tPlainModLoader)** (1.4.5 分支) 对 **[ImproveGame 更好的体验](https://github.com/487666123/ImproveGame)** (tModLoader 1.4.4, 75k 行) 的**第一批 QoL 功能复刻**。
 
-tPlainModLoader 只提供 Harmony 补丁 + UI + 设置框架, 没有物品/配方/贴图注册 API, 因此 ImproveGame 中的物品类内容 (魔杖、储存管理器、自动钓鱼机等) 无法直接移植; 本项目专注于其中"纯补丁"部分。
+tPlainModLoader 只提供 Harmony 补丁 + UI + 设置框架, 因此 ImproveGame 中的部分功能无法直接移植; 本项目专注于其中"纯补丁"部分。
 
 ## 功能列表
 
