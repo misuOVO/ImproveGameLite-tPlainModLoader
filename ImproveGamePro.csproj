@@ -1,0 +1,66 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <OutputType>Library</OutputType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>ImproveGamePro</AssemblyName>
+    <RootNamespace>ImproveGamePro</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>/home/misu/下载/Mods/ImproveGamePro/</OutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <!-- tools/ 是独立的开发期工具, 不参与 mod 编译 -->
+  <ItemGroup>
+    <Compile Remove="tools/**" />
+    <None Include="tools/**" />
+  </ItemGroup>
+
+  <!-- 全部运行时由游戏/加载器提供, 编译期引用 (Private=false 不拷贝) -->
+  <ItemGroup>
+    <Reference Include="Terraria">
+      <HintPath>dll/Terraria_v1.4.5.8_ref.exe</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.Xna.Framework">
+      <HintPath>dll/Microsoft.Xna.Framework.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.Xna.Framework.Game">
+      <HintPath>dll/Microsoft.Xna.Framework.Game.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.Xna.Framework.Graphics">
+      <HintPath>dll/Microsoft.Xna.Framework.Graphics.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ReLogic">
+      <HintPath>dll/ReLogic_ref.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="tContentPatch">
+      <HintPath>dll/tContentPatch.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>dll/0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>dll/Newtonsoft.Json.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- mod 元数据输出到模组文件夹根目录 (加载器从根目录读取) -->
+  <Target Name="CopyModMeta" AfterTargets="Build">
+    <Copy SourceFiles="Resource/info.json;Resource/loadConfig.json;Resource/ico.png" DestinationFolder="$(TargetDir)" />
+  </Target>
+</Project>
