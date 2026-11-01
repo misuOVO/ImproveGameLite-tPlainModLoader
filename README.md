@@ -278,3 +278,10 @@ MIT License, 详见 [LICENSE](LICENSE)。功能参考 [ImproveGame](https://gith
 - [tPlainMod](https://github.com/AmourLing/tPlainMod) — mod 工程结构范本
 
 MIT © 2026
+
+## 相关项目
+
+- [tPlainModLoader](https://github.com/github-user-64/tPlainModLoader)
+- [流光叠影 · LightsAndShadows-TPML](https://github.com/misuOVO/LightsAndShadows-TPML)
+- [光之女皇 视觉重铸 · EmpressVisualReforge](https://github.com/misuOVO/EmpressVisualReforge)
+

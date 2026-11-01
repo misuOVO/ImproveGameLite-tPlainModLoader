@@ -7,10 +7,14 @@
     <AssemblyName>ImproveGameLite</AssemblyName>
     <RootNamespace>ImproveGameLite</RootNamespace>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
-    <OutputPath>/home/misu/下载/Mods/ImproveGameLite/</OutputPath>
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
     <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
     <DebugType>none</DebugType>
+
+    <!-- 修改成你的 Terraria 安装目录, 或构建时传 -p:TerrariaDir="..." -->
+    <TerrariaDir Condition="'$(TerrariaDir)' == ''">D:\steam\steamapps\common\Terraria</TerrariaDir>
+    <ModsDir Condition="'$(ModsDir)' == ''">$(TerrariaDir)\Mods</ModsDir>
+    <OutputPath>$(ModsDir)\ImproveGameLite\</OutputPath>
   </PropertyGroup>
 
   <ItemGroup>
@@ -23,43 +27,42 @@
     <None Include="tools/**" />
   </ItemGroup>
 
-  <!-- 全部运行时由游戏/加载器提供, 编译期引用 (Private=false 不拷贝) -->
+  <!-- 全部运行时由游戏/加载器提供, 不拷贝 -->
   <ItemGroup>
     <Reference Include="Terraria">
-      <HintPath>dll/Terraria_v1.4.5.8_ref.exe</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="Microsoft.Xna.Framework">
-      <HintPath>dll/Microsoft.Xna.Framework.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="Microsoft.Xna.Framework.Game">
-      <HintPath>dll/Microsoft.Xna.Framework.Game.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="Microsoft.Xna.Framework.Graphics">
-      <HintPath>dll/Microsoft.Xna.Framework.Graphics.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="ReLogic">
-      <HintPath>dll/ReLogic_ref.dll</HintPath>
+      <HintPath>$(TerrariaDir)\Terraria.exe</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="tContentPatch">
-      <HintPath>dll/tContentPatch.dll</HintPath>
+      <HintPath>$(TerrariaDir)\tContentPatch.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="0Harmony">
-      <HintPath>dll/0Harmony.dll</HintPath>
+      <HintPath>$(TerrariaDir)\0Harmony.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="Newtonsoft.Json">
-      <HintPath>dll/Newtonsoft.Json.dll</HintPath>
+      <HintPath>$(TerrariaDir)\Newtonsoft.Json.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ReLogic">
+      <HintPath>$(TerrariaDir)\ReLogic.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.Xna.Framework">
+      <HintPath>$(WINDIR)\Microsoft.NET\assembly\GAC_32\Microsoft.Xna.Framework\v4.0_4.0.0.0__842cf8be1de50553\Microsoft.Xna.Framework.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.Xna.Framework.Game">
+      <HintPath>$(WINDIR)\Microsoft.NET\assembly\GAC_32\Microsoft.Xna.Framework.Game\v4.0_4.0.0.0__842cf8be1de50553\Microsoft.Xna.Framework.Game.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.Xna.Framework.Graphics">
+      <HintPath>$(WINDIR)\Microsoft.NET\assembly\GAC_32\Microsoft.Xna.Framework.Graphics\v4.0_4.0.0.0__842cf8be1de50553\Microsoft.Xna.Framework.Graphics.dll</HintPath>
       <Private>false</Private>
     </Reference>
   </ItemGroup>
 
-  <!-- mod 元数据输出到模组文件夹根目录 (加载器从根目录读取) -->
   <Target Name="CopyModMeta" AfterTargets="Build">
     <Copy SourceFiles="Resource/info.json;Resource/loadConfig.json;Resource/ico.png" DestinationFolder="$(TargetDir)" />
   </Target>
