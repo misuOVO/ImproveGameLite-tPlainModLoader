@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using Newtonsoft.Json;
 using tContentPatch;
 using tContentPatch.Content.UI;
-using tContentPatch.Content.UI.ModSet;
+using tContentPatch.Content.UI.Item1;
 using Terraria;
 using Terraria.UI;
 
@@ -264,7 +264,7 @@ namespace ImproveGameLite
         {
             instance = this;
 
-            var sv = new UIScrollViewer2();
+            var sv = new UIScrollViewer2(false);
             sv.Width.Set(0, 1f);
             sv.Height.Set(0, 1f);
 
@@ -297,17 +297,16 @@ namespace ImproveGameLite
         private static UIElement CreateSwitch(string text, Func<Data, bool> get, Action<Data, bool> set)
         {
             var s = new UIItemSwitch(null, text);
-            s.OnUpdate += _ =>
-            {
-                if (data == null) return;
-                s.SetVal(get(data));
-                if (s.IsMouseHovering) Main.instance.MouseText(text);
-            };
-            s.OnValUpdate += v =>
+            s.OnGetIsChecked = () => data != null && get(data);
+            s.OnSetIsChecked = v =>
             {
                 if (data == null || get(data) == v) return;
                 set(data, v);
                 if (instance != null) instance.NeedSave = true;
+            };
+            s.OnUpdate += _ =>
+            {
+                if (s.IsMouseHovering) Main.instance.MouseText(text);
             };
             return s;
         }
@@ -344,28 +343,30 @@ namespace ImproveGameLite
             s.Height.Pixels = 30;
             row.Append(s);
 
-            UIItemTextBox box = new UIItemTextBox("", 16, null, ""); // 占位文字留空: 原「输入」二字与滑条行视觉重叠
+            var box = new tContentPatch.Content.UI.UITextBox(null);
+            box.UIText.TextOriginX = 0f;
             box.Width.Set(0, 0.34f);
+            box.Height.Set(-8, 1f);
             box.HAlign = 1f;
-            box.TextBoxWidth = new StyleDimension(-8, 1f);
+            box.VAlign = 0.5f;
 
             box.OnUpdate += _ =>
             {
                 if (data == null || box.Focus) return; // 正在输入时不覆盖
                 float v = def.GetP(data);
                 string want = def.ParamIsInt ? ((int)v).ToString() : v.ToString("0.##");
-                if (box.GetText() != want) box.SetText(want);
+                if (box.Text != want) box.Text = want;
             };
             box.OnLostFocus += () =>
             {
                 if (data == null) return;
-                string current = box.GetText();
+                string current = box.Text;
                 float parsed;
                 if (!float.TryParse(current, out parsed))
                 {
                     // 解析失败: 恢复为配置值
                     float v = def.GetP(data);
-                    box.SetText(def.ParamIsInt ? ((int)v).ToString() : v.ToString("0.##"));
+                    box.Text = def.ParamIsInt ? ((int)v).ToString() : v.ToString("0.##");
                     return;
                 }
                 // 硬边界 (远宽于滑条): 允许自定义超出滑条范围的值
@@ -387,7 +388,7 @@ namespace ImproveGameLite
                     if (instance != null) instance.NeedSave = true;
                 }
                 string want = def.ParamIsInt ? ((int)parsed).ToString() : parsed.ToString("0.##");
-                if (box.GetText() != want) box.SetText(want);
+                if (box.Text != want) box.Text = want;
             };
             row.Append(box);
 
