@@ -197,14 +197,14 @@ dotnet build -c Release
 
 ## 编译环境说明 (dll/ 目录如何来)
 
-mod 编译需要针对 **Windows 版 Terraria 1.4.5.8 (XNA 4.0)** 而非本机 Linux 版 (FNA), `dll/` 内文件来源:
+mod 编译需要针对 **Windows 版 Terraria 1.4.6.1 (XNA 4.0)** 而非本机 Linux 版 (FNA), `dll/` 内文件来源:
 
 | 文件 | 来源 |
 | --- | --- |
 | `Terraria_v1.4.5.8_ref.exe` | 本机 Linux Terraria.exe 经 `tools/XnaDoctor` 手术: FNA 类型引用重定向到 XNA (仅编译期替身) |
 | `ReLogic_ref.dll` | 同上 (来自 tModLoader Libraries/ReLogic) |
 | `Microsoft.Xna.Framework*.dll` | 微软官方 XNA Framework 4.0 Redistributable (`xnafx40_redist.msi`) 内提取, 强名称 token `842cf8be1de50553` 与 tContentPatch.dll 完全一致 |
-| `tContentPatch.dll` `0Harmony.dll` `Newtonsoft.Json.dll` `CommandHelp.dll` | tPlainModLoader 官方 Release `v1-beta16-t1.4.5.8` |
+| `tContentPatch.dll` `0Harmony.dll` `Newtonsoft.Json.dll` `CommandHelp.dll` | tPlainModLoader 官方 Release `1-beta18-t1.4.6.1` |
 
 重建手术替身 (如需):
 
